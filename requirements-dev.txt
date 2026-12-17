@@ -1,0 +1,5 @@
+build==1.6.1
+coverage==7.18.0
+mypy==2.5.0
+pytest==9.2.0
+ruff==0.17.7

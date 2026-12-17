@@ -1,0 +1,67 @@
+{
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "sqlite": "3.53.1",
+  "runs": [
+    {
+      "process_import_ms": 142.10837639998317,
+      "depth1_s": 1.7237764360002075,
+      "depth1_trials_per_s": 1.7403648972955557,
+      "depth1_trials": 3,
+      "depth3_s": 9.46494265399997,
+      "depth3_trials_per_s": 1.1621834808847258,
+      "depth3_trials": 11,
+      "replay_s": 1.085274856666653,
+      "successful_replays": 3,
+      "minimize_s": 5.156764743000167,
+      "original": 3,
+      "reduced": 2,
+      "executions": 8
+    },
+    {
+      "process_import_ms": 104.38234680000278,
+      "depth1_s": 1.0996205939998163,
+      "depth1_trials_per_s": 2.7282137278710343,
+      "depth1_trials": 3,
+      "depth3_s": 7.363384931999917,
+      "depth3_trials_per_s": 1.493878169019254,
+      "depth3_trials": 11,
+      "replay_s": 0.7927125899999888,
+      "successful_replays": 3,
+      "minimize_s": 3.947042756999963,
+      "original": 3,
+      "reduced": 2,
+      "executions": 8
+    },
+    {
+      "process_import_ms": 80.18993619998582,
+      "depth1_s": 1.1978365129998565,
+      "depth1_trials_per_s": 2.5045154054344305,
+      "depth1_trials": 3,
+      "depth3_s": 9.536936539999942,
+      "depth3_trials_per_s": 1.153410212374137,
+      "depth3_trials": 11,
+      "replay_s": 1.583902877333306,
+      "successful_replays": 3,
+      "minimize_s": 4.897330055000111,
+      "original": 3,
+      "reduced": 2,
+      "executions": 8
+    }
+  ],
+  "median": {
+    "process_import_ms": 104.38234680000278,
+    "depth1_s": 1.1978365129998565,
+    "depth1_trials_per_s": 2.5045154054344305,
+    "depth1_trials": 3,
+    "depth3_s": 9.46494265399997,
+    "depth3_trials_per_s": 1.1621834808847258,
+    "depth3_trials": 11,
+    "replay_s": 1.085274856666653,
+    "successful_replays": 3,
+    "minimize_s": 4.897330055000111,
+    "original": 3,
+    "reduced": 2,
+    "executions": 8
+  }
+}

@@ -1,0 +1,16 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>CrashMatrix · Failure trace</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:900px;padding:5vh 5vw 10vh;background:#101318;color:#eef2fa;font:16px/1.6 system-ui;overflow-wrap:anywhere}
+small,code,b{font:600 14px/1.6 ui-monospace,monospace;color:#9bd9fb}
+h1{font-size:clamp(30px,5vw,48px);letter-spacing:-.04em;margin:18px 0;line-height:1.15}
+h2{font-size:19px;margin-top:32px}p{color:#b9c4d6}
+article,details{margin:12px 0;border:1px solid #354052;border-radius:10px;background:#181e27;padding:16px}
+summary{cursor:pointer;font-weight:650}summary:hover,summary:focus{color:#9bd9fb}
+em{font-style:normal;color:#ffab98}strong{color:#80e2ba}
+ol{padding-left:24px;border-left:2px solid #455369;margin-left:6px}
+li{padding:5px 0}li::marker{color:#839cbd}b{display:inline-block;min-width:110px}
+footer{margin-top:32px;border-top:1px solid #354052;padding-top:12px}
+</style></head><body><small>CRASHMATRIX &nbsp; / &nbsp; FAILURE TRACE</small><h1>ExactlyOneRefund R17</h1><p>recovery.py · Seed 0 · 2 crashes · a2a4351de192</p><article>Expected <strong>500 cents</strong> &nbsp; Observed <em>1000 cents</em></article><h2>Fault schedule</h2><p>Original (3) · dispatch #1 → credited #1 → reconciled #1</p><strong>Single-deletion minimal · 8 executions</strong><p>Recorded (2) · credited #1 → reconciled #1</p><h2>Execution timeline</h2><details open><summary>Start · Worker 0 &nbsp; 116.5 ms · <em>SIGKILL</em></summary><ol><li><b>state</b> Refund R17 payments=0, pending=False, done=False</li><li><b>checkpoint</b> dispatch </li><li><b>commit</b> Refund R17 500 cents credited</li><li><b>checkpoint</b> credited </li></ol><em>SIGKILL</em></details><details open><summary>Restart · Worker 1 &nbsp; 115.5 ms · <em>SIGKILL</em></summary><ol><li><b>state</b> Refund R17 payments=1, pending=True, done=False</li><li><b>recovery</b> Provider confirmed R17 </li><li><b>checkpoint</b> reconciled </li></ol><em>SIGKILL</em></details><details open><summary>Restart · Worker 2 &nbsp; 115.0 ms · <strong>Completed</strong></summary><ol><li><b>state</b> Refund R17 payments=1, pending=False, done=False</li><li><b>checkpoint</b> dispatch </li><li><b>commit</b> Refund R17 500 cents credited</li><li><b>checkpoint</b> credited </li><li><b>commit</b> Local completion R17</li></ol><strong>Completed</strong></details><h2>Final verification</h2><article><em>FAIL</em> · ExactlyOneRefund R17 expected 500 cents, found 1000 cents</article><article><em>FAIL</em> · RefundCount R17 expected 1, found 2</article><footer>Replay from the scenario directory<article><code>crashmatrix replay -- evidence/minimized.json</code></article>Worker times include startup. State and commits are scenario observations.</footer></body></html>

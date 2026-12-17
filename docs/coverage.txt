@@ -1,0 +1,15 @@
+Name                       Stmts   Miss  Cover   Missing
+--------------------------------------------------------
+crashmatrix/__init__.py        6      0   100%
+crashmatrix/__main__.py        2      0   100%
+crashmatrix/api.py            16      2    88%   12, 22
+crashmatrix/artifacts.py      87      5    94%   85, 92, 98, 105, 142
+crashmatrix/cli.py            99     14    86%   17-19, 139-148, 164
+crashmatrix/engine.py         55      2    96%   70, 79
+crashmatrix/model.py         105      2    98%   47, 51
+crashmatrix/replay.py         72      1    99%   94
+crashmatrix/report.py         29      0   100%
+crashmatrix/search.py         48      1    98%   33
+crashmatrix/worker.py         58      7    88%   30, 45, 63, 66-69
+--------------------------------------------------------
+TOTAL                        577     34    94%

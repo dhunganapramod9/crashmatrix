@@ -1,0 +1,7 @@
+include LICENSE CHANGELOG.md SECURITY.md CONTRIBUTING.md PROGRESS.md
+include recovery.py demo.py benchmark.py refunds.py test_crashmatrix.py
+recursive-include docs *.md *.json *.txt
+recursive-include tests *.py
+recursive-include examples *.py
+recursive-include evidence *.json *.html
+include requirements-dev.txt

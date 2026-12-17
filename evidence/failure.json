@@ -1,0 +1,123 @@
+{
+  "scenario": "recovery.py",
+  "sha256": "9c018e6fe7f81c7fc0ce95097c7084bf3659b335ec4147d3dc766cd728af19f2",
+  "config": {
+    "depth": 3,
+    "restarts": 8,
+    "timeout": 10.0,
+    "budget": 100,
+    "seed": 0,
+    "strategy": "exhaustive",
+    "occurrence": 0,
+    "variant": ""
+  },
+  "trial": {
+    "faults": [
+      {
+        "name": "credited",
+        "occurrence": 1
+      },
+      {
+        "name": "reconciled",
+        "occurrence": 1
+      }
+    ],
+    "history": [
+      {
+        "events": [
+          {
+            "kind": "state",
+            "name": "Refund R17",
+            "detail": "payments=0, pending=False, done=False"
+          },
+          {
+            "kind": "checkpoint",
+            "name": "dispatch",
+            "detail": ""
+          },
+          {
+            "kind": "commit",
+            "name": "Refund R17",
+            "detail": "500 cents credited"
+          },
+          {
+            "kind": "checkpoint",
+            "name": "credited",
+            "detail": ""
+          }
+        ],
+        "killed": true,
+        "elapsed_ms": 115.953
+      },
+      {
+        "events": [
+          {
+            "kind": "state",
+            "name": "Refund R17",
+            "detail": "payments=1, pending=True, done=False"
+          },
+          {
+            "kind": "recovery",
+            "name": "Provider confirmed R17",
+            "detail": ""
+          },
+          {
+            "kind": "checkpoint",
+            "name": "reconciled",
+            "detail": ""
+          }
+        ],
+        "killed": true,
+        "elapsed_ms": 114.838
+      },
+      {
+        "events": [
+          {
+            "kind": "state",
+            "name": "Refund R17",
+            "detail": "payments=1, pending=False, done=False"
+          },
+          {
+            "kind": "checkpoint",
+            "name": "dispatch",
+            "detail": ""
+          },
+          {
+            "kind": "commit",
+            "name": "Refund R17",
+            "detail": "500 cents credited"
+          },
+          {
+            "kind": "checkpoint",
+            "name": "credited",
+            "detail": ""
+          },
+          {
+            "kind": "commit",
+            "name": "Local completion",
+            "detail": "R17"
+          }
+        ],
+        "killed": false,
+        "elapsed_ms": 115.251
+      }
+    ],
+    "checks": [
+      {
+        "name": "ExactlyOneRefund R17",
+        "expected": "500 cents",
+        "observed": "1000 cents"
+      },
+      {
+        "name": "RefundCount R17",
+        "expected": "1",
+        "observed": "2"
+      }
+    ]
+  },
+  "signature": "a2a4351de192e0d4692a23919ae4f64c32ea9a2d64e9bb336de646c02b73763a",
+  "reduction": null,
+  "schema": 1,
+  "framework": "0.2.0",
+  "setup": "empty directory + optional setup(state, seed)"
+}

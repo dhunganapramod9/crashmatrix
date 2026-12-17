@@ -1,0 +1,12 @@
+__pycache__/
+*.egg-info/
+build/
+dist/
+.*_cache/
+.venv/
+.coverage*
+.pytest_cache/
+.crashmatrix/
+report.html
+!evidence/report.html
+/minimized.json
