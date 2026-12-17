@@ -81,6 +81,56 @@ def test_recovery() -> None:
     assert_fixed(Path("evidence/minimized.json"), Path("examples/fixed.py"))
 ```
 
+## Can any recovery rule work?
+
+Two clients restart with the same unknown outcome. One payment never reached
+the ledger. The other committed before the provider discarded its idempotency
+key. With two stale reads the clients see identical replies, but they need
+opposite actions.
+
+The [recovery experiment](docs/ambiguity.md) searches for a decision tree
+that works in every supplied history or returns a smallest conflicting set.
+A separate checker evaluates all 81,610 candidate trees through three reads.
+The study includes a held-out case that breaks the learned rule.
+
+```sh
+python examples/verify_ambiguity.py evidence/ambiguity.json
+python -m examples.ambiguity fresh.json
+```
+
+## When a lost HTTP reply meets a crash
+
+[The HTTP example](examples/http_refund.py) sends a real POST to an ephemeral
+loopback server. The provider commits 500 cents in SQLite and closes the socket
+without sending headers. The client records an unknown result. Without a crash,
+it checks twice and sees a stale 404 followed by 200. Kill it at `pending` and
+the recovery path immediately repeats the POST after the first 404.
+
+Run these commands from the project root after installation.
+
+```sh
+cd examples
+crashmatrix test http_refund.py --variant clean --depth 2
+crashmatrix test http_refund.py --variant lost --depth 2 --out lost-http  # exit 1
+crashmatrix minimize lost-http/failure-002.json -o lost-http/minimized.json
+crashmatrix replay lost-http/minimized.json  # exit 1
+crashmatrix report lost-http/minimized.json -o lost-http/report.html
+crashmatrix test http_refund.py --variant keyed --depth 2
+cd ..
+```
+
+| Variant | Through depth two | Provider behavior |
+| --- | --- | --- |
+| clean | 3 passed | Returns a normal reply |
+| lost | 2 failures in 7 trials | Credits R17 twice after a restart at pending |
+| keyed | 7 passed | A unique request key suppresses the second credit |
+
+The minimizer removes the earlier dispatch crash. Response loss and the stale
+first lookup are fixed scenario inputs. Only process deaths are explored and
+reduced. The synchronous server shares the worker process and reopens the
+same ledger on restart. This fixture models a stale read explicitly and uses
+no external service. It requires permission to bind a local TCP port.
+
 ## More experiments
 
 ```sh

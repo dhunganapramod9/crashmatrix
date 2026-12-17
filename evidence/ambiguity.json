@@ -1,0 +1,2889 @@
+{
+  "source": "ba02f9c47ebefd3bc172f18e3621f1ffa42ab9e1e476b1c1b9358720711cd909",
+  "holdout": {
+    "provider": {
+      "committed": true,
+      "expired": true,
+      "misses": 3
+    },
+    "policy": {
+      "choice": "status",
+      "branches": {
+        "missing": {
+          "choice": "status",
+          "branches": {
+            "missing": {
+              "choice": "status",
+              "branches": {
+                "missing": {
+                  "choice": "retry",
+                  "branches": {}
+                },
+                "found": {
+                  "choice": "accept",
+                  "branches": {}
+                }
+              }
+            },
+            "found": {
+              "choice": "accept",
+              "branches": {}
+            }
+          }
+        },
+        "found": {
+          "choice": "accept",
+          "branches": {}
+        }
+      }
+    },
+    "events": [
+      {
+        "kind": "client",
+        "name": "R17 unknown",
+        "detail": ""
+      },
+      {
+        "kind": "read",
+        "name": "status",
+        "detail": "missing"
+      },
+      {
+        "kind": "read",
+        "name": "status",
+        "detail": "missing"
+      },
+      {
+        "kind": "read",
+        "name": "status",
+        "detail": "missing"
+      },
+      {
+        "kind": "action",
+        "name": "retry",
+        "detail": ""
+      }
+    ],
+    "credits": 2
+  },
+  "observations": [
+    {
+      "world": "aborted",
+      "queries": [],
+      "replies": [],
+      "action": "accept",
+      "passed": false,
+      "credits": 0
+    },
+    {
+      "world": "aborted",
+      "queries": [],
+      "replies": [],
+      "action": "retry",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "retained",
+      "queries": [],
+      "replies": [],
+      "action": "accept",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "retained",
+      "queries": [],
+      "replies": [],
+      "action": "retry",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "visible",
+      "queries": [],
+      "replies": [],
+      "action": "accept",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "visible",
+      "queries": [],
+      "replies": [],
+      "action": "retry",
+      "passed": false,
+      "credits": 2
+    },
+    {
+      "world": "one_miss",
+      "queries": [],
+      "replies": [],
+      "action": "accept",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "one_miss",
+      "queries": [],
+      "replies": [],
+      "action": "retry",
+      "passed": false,
+      "credits": 2
+    },
+    {
+      "world": "two_misses",
+      "queries": [],
+      "replies": [],
+      "action": "accept",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "two_misses",
+      "queries": [],
+      "replies": [],
+      "action": "retry",
+      "passed": false,
+      "credits": 2
+    },
+    {
+      "world": "aborted",
+      "queries": [
+        "status"
+      ],
+      "replies": [
+        "missing"
+      ],
+      "action": "accept",
+      "passed": false,
+      "credits": 0
+    },
+    {
+      "world": "aborted",
+      "queries": [
+        "status"
+      ],
+      "replies": [
+        "missing"
+      ],
+      "action": "retry",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "retained",
+      "queries": [
+        "status"
+      ],
+      "replies": [
+        "missing"
+      ],
+      "action": "accept",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "retained",
+      "queries": [
+        "status"
+      ],
+      "replies": [
+        "missing"
+      ],
+      "action": "retry",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "visible",
+      "queries": [
+        "status"
+      ],
+      "replies": [
+        "found"
+      ],
+      "action": "accept",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "visible",
+      "queries": [
+        "status"
+      ],
+      "replies": [
+        "found"
+      ],
+      "action": "retry",
+      "passed": false,
+      "credits": 2
+    },
+    {
+      "world": "one_miss",
+      "queries": [
+        "status"
+      ],
+      "replies": [
+        "missing"
+      ],
+      "action": "accept",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "one_miss",
+      "queries": [
+        "status"
+      ],
+      "replies": [
+        "missing"
+      ],
+      "action": "retry",
+      "passed": false,
+      "credits": 2
+    },
+    {
+      "world": "two_misses",
+      "queries": [
+        "status"
+      ],
+      "replies": [
+        "missing"
+      ],
+      "action": "accept",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "two_misses",
+      "queries": [
+        "status"
+      ],
+      "replies": [
+        "missing"
+      ],
+      "action": "retry",
+      "passed": false,
+      "credits": 2
+    },
+    {
+      "world": "aborted",
+      "queries": [
+        "receipt"
+      ],
+      "replies": [
+        "missing"
+      ],
+      "action": "accept",
+      "passed": false,
+      "credits": 0
+    },
+    {
+      "world": "aborted",
+      "queries": [
+        "receipt"
+      ],
+      "replies": [
+        "missing"
+      ],
+      "action": "retry",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "retained",
+      "queries": [
+        "receipt"
+      ],
+      "replies": [
+        "found"
+      ],
+      "action": "accept",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "retained",
+      "queries": [
+        "receipt"
+      ],
+      "replies": [
+        "found"
+      ],
+      "action": "retry",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "visible",
+      "queries": [
+        "receipt"
+      ],
+      "replies": [
+        "missing"
+      ],
+      "action": "accept",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "visible",
+      "queries": [
+        "receipt"
+      ],
+      "replies": [
+        "missing"
+      ],
+      "action": "retry",
+      "passed": false,
+      "credits": 2
+    },
+    {
+      "world": "one_miss",
+      "queries": [
+        "receipt"
+      ],
+      "replies": [
+        "missing"
+      ],
+      "action": "accept",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "one_miss",
+      "queries": [
+        "receipt"
+      ],
+      "replies": [
+        "missing"
+      ],
+      "action": "retry",
+      "passed": false,
+      "credits": 2
+    },
+    {
+      "world": "two_misses",
+      "queries": [
+        "receipt"
+      ],
+      "replies": [
+        "missing"
+      ],
+      "action": "accept",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "two_misses",
+      "queries": [
+        "receipt"
+      ],
+      "replies": [
+        "missing"
+      ],
+      "action": "retry",
+      "passed": false,
+      "credits": 2
+    },
+    {
+      "world": "aborted",
+      "queries": [
+        "status",
+        "status"
+      ],
+      "replies": [
+        "missing",
+        "missing"
+      ],
+      "action": "accept",
+      "passed": false,
+      "credits": 0
+    },
+    {
+      "world": "aborted",
+      "queries": [
+        "status",
+        "status"
+      ],
+      "replies": [
+        "missing",
+        "missing"
+      ],
+      "action": "retry",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "retained",
+      "queries": [
+        "status",
+        "status"
+      ],
+      "replies": [
+        "missing",
+        "missing"
+      ],
+      "action": "accept",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "retained",
+      "queries": [
+        "status",
+        "status"
+      ],
+      "replies": [
+        "missing",
+        "missing"
+      ],
+      "action": "retry",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "visible",
+      "queries": [
+        "status",
+        "status"
+      ],
+      "replies": [
+        "found",
+        "found"
+      ],
+      "action": "accept",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "visible",
+      "queries": [
+        "status",
+        "status"
+      ],
+      "replies": [
+        "found",
+        "found"
+      ],
+      "action": "retry",
+      "passed": false,
+      "credits": 2
+    },
+    {
+      "world": "one_miss",
+      "queries": [
+        "status",
+        "status"
+      ],
+      "replies": [
+        "missing",
+        "found"
+      ],
+      "action": "accept",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "one_miss",
+      "queries": [
+        "status",
+        "status"
+      ],
+      "replies": [
+        "missing",
+        "found"
+      ],
+      "action": "retry",
+      "passed": false,
+      "credits": 2
+    },
+    {
+      "world": "two_misses",
+      "queries": [
+        "status",
+        "status"
+      ],
+      "replies": [
+        "missing",
+        "missing"
+      ],
+      "action": "accept",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "two_misses",
+      "queries": [
+        "status",
+        "status"
+      ],
+      "replies": [
+        "missing",
+        "missing"
+      ],
+      "action": "retry",
+      "passed": false,
+      "credits": 2
+    },
+    {
+      "world": "aborted",
+      "queries": [
+        "status",
+        "receipt"
+      ],
+      "replies": [
+        "missing",
+        "missing"
+      ],
+      "action": "accept",
+      "passed": false,
+      "credits": 0
+    },
+    {
+      "world": "aborted",
+      "queries": [
+        "status",
+        "receipt"
+      ],
+      "replies": [
+        "missing",
+        "missing"
+      ],
+      "action": "retry",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "retained",
+      "queries": [
+        "status",
+        "receipt"
+      ],
+      "replies": [
+        "missing",
+        "found"
+      ],
+      "action": "accept",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "retained",
+      "queries": [
+        "status",
+        "receipt"
+      ],
+      "replies": [
+        "missing",
+        "found"
+      ],
+      "action": "retry",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "visible",
+      "queries": [
+        "status",
+        "receipt"
+      ],
+      "replies": [
+        "found",
+        "missing"
+      ],
+      "action": "accept",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "visible",
+      "queries": [
+        "status",
+        "receipt"
+      ],
+      "replies": [
+        "found",
+        "missing"
+      ],
+      "action": "retry",
+      "passed": false,
+      "credits": 2
+    },
+    {
+      "world": "one_miss",
+      "queries": [
+        "status",
+        "receipt"
+      ],
+      "replies": [
+        "missing",
+        "missing"
+      ],
+      "action": "accept",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "one_miss",
+      "queries": [
+        "status",
+        "receipt"
+      ],
+      "replies": [
+        "missing",
+        "missing"
+      ],
+      "action": "retry",
+      "passed": false,
+      "credits": 2
+    },
+    {
+      "world": "two_misses",
+      "queries": [
+        "status",
+        "receipt"
+      ],
+      "replies": [
+        "missing",
+        "missing"
+      ],
+      "action": "accept",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "two_misses",
+      "queries": [
+        "status",
+        "receipt"
+      ],
+      "replies": [
+        "missing",
+        "missing"
+      ],
+      "action": "retry",
+      "passed": false,
+      "credits": 2
+    },
+    {
+      "world": "aborted",
+      "queries": [
+        "receipt",
+        "status"
+      ],
+      "replies": [
+        "missing",
+        "missing"
+      ],
+      "action": "accept",
+      "passed": false,
+      "credits": 0
+    },
+    {
+      "world": "aborted",
+      "queries": [
+        "receipt",
+        "status"
+      ],
+      "replies": [
+        "missing",
+        "missing"
+      ],
+      "action": "retry",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "retained",
+      "queries": [
+        "receipt",
+        "status"
+      ],
+      "replies": [
+        "found",
+        "missing"
+      ],
+      "action": "accept",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "retained",
+      "queries": [
+        "receipt",
+        "status"
+      ],
+      "replies": [
+        "found",
+        "missing"
+      ],
+      "action": "retry",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "visible",
+      "queries": [
+        "receipt",
+        "status"
+      ],
+      "replies": [
+        "missing",
+        "found"
+      ],
+      "action": "accept",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "visible",
+      "queries": [
+        "receipt",
+        "status"
+      ],
+      "replies": [
+        "missing",
+        "found"
+      ],
+      "action": "retry",
+      "passed": false,
+      "credits": 2
+    },
+    {
+      "world": "one_miss",
+      "queries": [
+        "receipt",
+        "status"
+      ],
+      "replies": [
+        "missing",
+        "missing"
+      ],
+      "action": "accept",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "one_miss",
+      "queries": [
+        "receipt",
+        "status"
+      ],
+      "replies": [
+        "missing",
+        "missing"
+      ],
+      "action": "retry",
+      "passed": false,
+      "credits": 2
+    },
+    {
+      "world": "two_misses",
+      "queries": [
+        "receipt",
+        "status"
+      ],
+      "replies": [
+        "missing",
+        "missing"
+      ],
+      "action": "accept",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "two_misses",
+      "queries": [
+        "receipt",
+        "status"
+      ],
+      "replies": [
+        "missing",
+        "missing"
+      ],
+      "action": "retry",
+      "passed": false,
+      "credits": 2
+    },
+    {
+      "world": "aborted",
+      "queries": [
+        "receipt",
+        "receipt"
+      ],
+      "replies": [
+        "missing",
+        "missing"
+      ],
+      "action": "accept",
+      "passed": false,
+      "credits": 0
+    },
+    {
+      "world": "aborted",
+      "queries": [
+        "receipt",
+        "receipt"
+      ],
+      "replies": [
+        "missing",
+        "missing"
+      ],
+      "action": "retry",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "retained",
+      "queries": [
+        "receipt",
+        "receipt"
+      ],
+      "replies": [
+        "found",
+        "found"
+      ],
+      "action": "accept",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "retained",
+      "queries": [
+        "receipt",
+        "receipt"
+      ],
+      "replies": [
+        "found",
+        "found"
+      ],
+      "action": "retry",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "visible",
+      "queries": [
+        "receipt",
+        "receipt"
+      ],
+      "replies": [
+        "missing",
+        "missing"
+      ],
+      "action": "accept",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "visible",
+      "queries": [
+        "receipt",
+        "receipt"
+      ],
+      "replies": [
+        "missing",
+        "missing"
+      ],
+      "action": "retry",
+      "passed": false,
+      "credits": 2
+    },
+    {
+      "world": "one_miss",
+      "queries": [
+        "receipt",
+        "receipt"
+      ],
+      "replies": [
+        "missing",
+        "missing"
+      ],
+      "action": "accept",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "one_miss",
+      "queries": [
+        "receipt",
+        "receipt"
+      ],
+      "replies": [
+        "missing",
+        "missing"
+      ],
+      "action": "retry",
+      "passed": false,
+      "credits": 2
+    },
+    {
+      "world": "two_misses",
+      "queries": [
+        "receipt",
+        "receipt"
+      ],
+      "replies": [
+        "missing",
+        "missing"
+      ],
+      "action": "accept",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "two_misses",
+      "queries": [
+        "receipt",
+        "receipt"
+      ],
+      "replies": [
+        "missing",
+        "missing"
+      ],
+      "action": "retry",
+      "passed": false,
+      "credits": 2
+    },
+    {
+      "world": "aborted",
+      "queries": [
+        "status",
+        "status",
+        "status"
+      ],
+      "replies": [
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "action": "accept",
+      "passed": false,
+      "credits": 0
+    },
+    {
+      "world": "aborted",
+      "queries": [
+        "status",
+        "status",
+        "status"
+      ],
+      "replies": [
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "action": "retry",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "retained",
+      "queries": [
+        "status",
+        "status",
+        "status"
+      ],
+      "replies": [
+        "missing",
+        "missing",
+        "found"
+      ],
+      "action": "accept",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "retained",
+      "queries": [
+        "status",
+        "status",
+        "status"
+      ],
+      "replies": [
+        "missing",
+        "missing",
+        "found"
+      ],
+      "action": "retry",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "visible",
+      "queries": [
+        "status",
+        "status",
+        "status"
+      ],
+      "replies": [
+        "found",
+        "found",
+        "found"
+      ],
+      "action": "accept",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "visible",
+      "queries": [
+        "status",
+        "status",
+        "status"
+      ],
+      "replies": [
+        "found",
+        "found",
+        "found"
+      ],
+      "action": "retry",
+      "passed": false,
+      "credits": 2
+    },
+    {
+      "world": "one_miss",
+      "queries": [
+        "status",
+        "status",
+        "status"
+      ],
+      "replies": [
+        "missing",
+        "found",
+        "found"
+      ],
+      "action": "accept",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "one_miss",
+      "queries": [
+        "status",
+        "status",
+        "status"
+      ],
+      "replies": [
+        "missing",
+        "found",
+        "found"
+      ],
+      "action": "retry",
+      "passed": false,
+      "credits": 2
+    },
+    {
+      "world": "two_misses",
+      "queries": [
+        "status",
+        "status",
+        "status"
+      ],
+      "replies": [
+        "missing",
+        "missing",
+        "found"
+      ],
+      "action": "accept",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "two_misses",
+      "queries": [
+        "status",
+        "status",
+        "status"
+      ],
+      "replies": [
+        "missing",
+        "missing",
+        "found"
+      ],
+      "action": "retry",
+      "passed": false,
+      "credits": 2
+    },
+    {
+      "world": "aborted",
+      "queries": [
+        "status",
+        "status",
+        "receipt"
+      ],
+      "replies": [
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "action": "accept",
+      "passed": false,
+      "credits": 0
+    },
+    {
+      "world": "aborted",
+      "queries": [
+        "status",
+        "status",
+        "receipt"
+      ],
+      "replies": [
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "action": "retry",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "retained",
+      "queries": [
+        "status",
+        "status",
+        "receipt"
+      ],
+      "replies": [
+        "missing",
+        "missing",
+        "found"
+      ],
+      "action": "accept",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "retained",
+      "queries": [
+        "status",
+        "status",
+        "receipt"
+      ],
+      "replies": [
+        "missing",
+        "missing",
+        "found"
+      ],
+      "action": "retry",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "visible",
+      "queries": [
+        "status",
+        "status",
+        "receipt"
+      ],
+      "replies": [
+        "found",
+        "found",
+        "missing"
+      ],
+      "action": "accept",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "visible",
+      "queries": [
+        "status",
+        "status",
+        "receipt"
+      ],
+      "replies": [
+        "found",
+        "found",
+        "missing"
+      ],
+      "action": "retry",
+      "passed": false,
+      "credits": 2
+    },
+    {
+      "world": "one_miss",
+      "queries": [
+        "status",
+        "status",
+        "receipt"
+      ],
+      "replies": [
+        "missing",
+        "found",
+        "missing"
+      ],
+      "action": "accept",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "one_miss",
+      "queries": [
+        "status",
+        "status",
+        "receipt"
+      ],
+      "replies": [
+        "missing",
+        "found",
+        "missing"
+      ],
+      "action": "retry",
+      "passed": false,
+      "credits": 2
+    },
+    {
+      "world": "two_misses",
+      "queries": [
+        "status",
+        "status",
+        "receipt"
+      ],
+      "replies": [
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "action": "accept",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "two_misses",
+      "queries": [
+        "status",
+        "status",
+        "receipt"
+      ],
+      "replies": [
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "action": "retry",
+      "passed": false,
+      "credits": 2
+    },
+    {
+      "world": "aborted",
+      "queries": [
+        "status",
+        "receipt",
+        "status"
+      ],
+      "replies": [
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "action": "accept",
+      "passed": false,
+      "credits": 0
+    },
+    {
+      "world": "aborted",
+      "queries": [
+        "status",
+        "receipt",
+        "status"
+      ],
+      "replies": [
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "action": "retry",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "retained",
+      "queries": [
+        "status",
+        "receipt",
+        "status"
+      ],
+      "replies": [
+        "missing",
+        "found",
+        "missing"
+      ],
+      "action": "accept",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "retained",
+      "queries": [
+        "status",
+        "receipt",
+        "status"
+      ],
+      "replies": [
+        "missing",
+        "found",
+        "missing"
+      ],
+      "action": "retry",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "visible",
+      "queries": [
+        "status",
+        "receipt",
+        "status"
+      ],
+      "replies": [
+        "found",
+        "missing",
+        "found"
+      ],
+      "action": "accept",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "visible",
+      "queries": [
+        "status",
+        "receipt",
+        "status"
+      ],
+      "replies": [
+        "found",
+        "missing",
+        "found"
+      ],
+      "action": "retry",
+      "passed": false,
+      "credits": 2
+    },
+    {
+      "world": "one_miss",
+      "queries": [
+        "status",
+        "receipt",
+        "status"
+      ],
+      "replies": [
+        "missing",
+        "missing",
+        "found"
+      ],
+      "action": "accept",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "one_miss",
+      "queries": [
+        "status",
+        "receipt",
+        "status"
+      ],
+      "replies": [
+        "missing",
+        "missing",
+        "found"
+      ],
+      "action": "retry",
+      "passed": false,
+      "credits": 2
+    },
+    {
+      "world": "two_misses",
+      "queries": [
+        "status",
+        "receipt",
+        "status"
+      ],
+      "replies": [
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "action": "accept",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "two_misses",
+      "queries": [
+        "status",
+        "receipt",
+        "status"
+      ],
+      "replies": [
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "action": "retry",
+      "passed": false,
+      "credits": 2
+    },
+    {
+      "world": "aborted",
+      "queries": [
+        "status",
+        "receipt",
+        "receipt"
+      ],
+      "replies": [
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "action": "accept",
+      "passed": false,
+      "credits": 0
+    },
+    {
+      "world": "aborted",
+      "queries": [
+        "status",
+        "receipt",
+        "receipt"
+      ],
+      "replies": [
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "action": "retry",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "retained",
+      "queries": [
+        "status",
+        "receipt",
+        "receipt"
+      ],
+      "replies": [
+        "missing",
+        "found",
+        "found"
+      ],
+      "action": "accept",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "retained",
+      "queries": [
+        "status",
+        "receipt",
+        "receipt"
+      ],
+      "replies": [
+        "missing",
+        "found",
+        "found"
+      ],
+      "action": "retry",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "visible",
+      "queries": [
+        "status",
+        "receipt",
+        "receipt"
+      ],
+      "replies": [
+        "found",
+        "missing",
+        "missing"
+      ],
+      "action": "accept",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "visible",
+      "queries": [
+        "status",
+        "receipt",
+        "receipt"
+      ],
+      "replies": [
+        "found",
+        "missing",
+        "missing"
+      ],
+      "action": "retry",
+      "passed": false,
+      "credits": 2
+    },
+    {
+      "world": "one_miss",
+      "queries": [
+        "status",
+        "receipt",
+        "receipt"
+      ],
+      "replies": [
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "action": "accept",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "one_miss",
+      "queries": [
+        "status",
+        "receipt",
+        "receipt"
+      ],
+      "replies": [
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "action": "retry",
+      "passed": false,
+      "credits": 2
+    },
+    {
+      "world": "two_misses",
+      "queries": [
+        "status",
+        "receipt",
+        "receipt"
+      ],
+      "replies": [
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "action": "accept",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "two_misses",
+      "queries": [
+        "status",
+        "receipt",
+        "receipt"
+      ],
+      "replies": [
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "action": "retry",
+      "passed": false,
+      "credits": 2
+    },
+    {
+      "world": "aborted",
+      "queries": [
+        "receipt",
+        "status",
+        "status"
+      ],
+      "replies": [
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "action": "accept",
+      "passed": false,
+      "credits": 0
+    },
+    {
+      "world": "aborted",
+      "queries": [
+        "receipt",
+        "status",
+        "status"
+      ],
+      "replies": [
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "action": "retry",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "retained",
+      "queries": [
+        "receipt",
+        "status",
+        "status"
+      ],
+      "replies": [
+        "found",
+        "missing",
+        "missing"
+      ],
+      "action": "accept",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "retained",
+      "queries": [
+        "receipt",
+        "status",
+        "status"
+      ],
+      "replies": [
+        "found",
+        "missing",
+        "missing"
+      ],
+      "action": "retry",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "visible",
+      "queries": [
+        "receipt",
+        "status",
+        "status"
+      ],
+      "replies": [
+        "missing",
+        "found",
+        "found"
+      ],
+      "action": "accept",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "visible",
+      "queries": [
+        "receipt",
+        "status",
+        "status"
+      ],
+      "replies": [
+        "missing",
+        "found",
+        "found"
+      ],
+      "action": "retry",
+      "passed": false,
+      "credits": 2
+    },
+    {
+      "world": "one_miss",
+      "queries": [
+        "receipt",
+        "status",
+        "status"
+      ],
+      "replies": [
+        "missing",
+        "missing",
+        "found"
+      ],
+      "action": "accept",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "one_miss",
+      "queries": [
+        "receipt",
+        "status",
+        "status"
+      ],
+      "replies": [
+        "missing",
+        "missing",
+        "found"
+      ],
+      "action": "retry",
+      "passed": false,
+      "credits": 2
+    },
+    {
+      "world": "two_misses",
+      "queries": [
+        "receipt",
+        "status",
+        "status"
+      ],
+      "replies": [
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "action": "accept",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "two_misses",
+      "queries": [
+        "receipt",
+        "status",
+        "status"
+      ],
+      "replies": [
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "action": "retry",
+      "passed": false,
+      "credits": 2
+    },
+    {
+      "world": "aborted",
+      "queries": [
+        "receipt",
+        "status",
+        "receipt"
+      ],
+      "replies": [
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "action": "accept",
+      "passed": false,
+      "credits": 0
+    },
+    {
+      "world": "aborted",
+      "queries": [
+        "receipt",
+        "status",
+        "receipt"
+      ],
+      "replies": [
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "action": "retry",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "retained",
+      "queries": [
+        "receipt",
+        "status",
+        "receipt"
+      ],
+      "replies": [
+        "found",
+        "missing",
+        "found"
+      ],
+      "action": "accept",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "retained",
+      "queries": [
+        "receipt",
+        "status",
+        "receipt"
+      ],
+      "replies": [
+        "found",
+        "missing",
+        "found"
+      ],
+      "action": "retry",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "visible",
+      "queries": [
+        "receipt",
+        "status",
+        "receipt"
+      ],
+      "replies": [
+        "missing",
+        "found",
+        "missing"
+      ],
+      "action": "accept",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "visible",
+      "queries": [
+        "receipt",
+        "status",
+        "receipt"
+      ],
+      "replies": [
+        "missing",
+        "found",
+        "missing"
+      ],
+      "action": "retry",
+      "passed": false,
+      "credits": 2
+    },
+    {
+      "world": "one_miss",
+      "queries": [
+        "receipt",
+        "status",
+        "receipt"
+      ],
+      "replies": [
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "action": "accept",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "one_miss",
+      "queries": [
+        "receipt",
+        "status",
+        "receipt"
+      ],
+      "replies": [
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "action": "retry",
+      "passed": false,
+      "credits": 2
+    },
+    {
+      "world": "two_misses",
+      "queries": [
+        "receipt",
+        "status",
+        "receipt"
+      ],
+      "replies": [
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "action": "accept",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "two_misses",
+      "queries": [
+        "receipt",
+        "status",
+        "receipt"
+      ],
+      "replies": [
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "action": "retry",
+      "passed": false,
+      "credits": 2
+    },
+    {
+      "world": "aborted",
+      "queries": [
+        "receipt",
+        "receipt",
+        "status"
+      ],
+      "replies": [
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "action": "accept",
+      "passed": false,
+      "credits": 0
+    },
+    {
+      "world": "aborted",
+      "queries": [
+        "receipt",
+        "receipt",
+        "status"
+      ],
+      "replies": [
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "action": "retry",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "retained",
+      "queries": [
+        "receipt",
+        "receipt",
+        "status"
+      ],
+      "replies": [
+        "found",
+        "found",
+        "missing"
+      ],
+      "action": "accept",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "retained",
+      "queries": [
+        "receipt",
+        "receipt",
+        "status"
+      ],
+      "replies": [
+        "found",
+        "found",
+        "missing"
+      ],
+      "action": "retry",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "visible",
+      "queries": [
+        "receipt",
+        "receipt",
+        "status"
+      ],
+      "replies": [
+        "missing",
+        "missing",
+        "found"
+      ],
+      "action": "accept",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "visible",
+      "queries": [
+        "receipt",
+        "receipt",
+        "status"
+      ],
+      "replies": [
+        "missing",
+        "missing",
+        "found"
+      ],
+      "action": "retry",
+      "passed": false,
+      "credits": 2
+    },
+    {
+      "world": "one_miss",
+      "queries": [
+        "receipt",
+        "receipt",
+        "status"
+      ],
+      "replies": [
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "action": "accept",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "one_miss",
+      "queries": [
+        "receipt",
+        "receipt",
+        "status"
+      ],
+      "replies": [
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "action": "retry",
+      "passed": false,
+      "credits": 2
+    },
+    {
+      "world": "two_misses",
+      "queries": [
+        "receipt",
+        "receipt",
+        "status"
+      ],
+      "replies": [
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "action": "accept",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "two_misses",
+      "queries": [
+        "receipt",
+        "receipt",
+        "status"
+      ],
+      "replies": [
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "action": "retry",
+      "passed": false,
+      "credits": 2
+    },
+    {
+      "world": "aborted",
+      "queries": [
+        "receipt",
+        "receipt",
+        "receipt"
+      ],
+      "replies": [
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "action": "accept",
+      "passed": false,
+      "credits": 0
+    },
+    {
+      "world": "aborted",
+      "queries": [
+        "receipt",
+        "receipt",
+        "receipt"
+      ],
+      "replies": [
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "action": "retry",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "retained",
+      "queries": [
+        "receipt",
+        "receipt",
+        "receipt"
+      ],
+      "replies": [
+        "found",
+        "found",
+        "found"
+      ],
+      "action": "accept",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "retained",
+      "queries": [
+        "receipt",
+        "receipt",
+        "receipt"
+      ],
+      "replies": [
+        "found",
+        "found",
+        "found"
+      ],
+      "action": "retry",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "visible",
+      "queries": [
+        "receipt",
+        "receipt",
+        "receipt"
+      ],
+      "replies": [
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "action": "accept",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "visible",
+      "queries": [
+        "receipt",
+        "receipt",
+        "receipt"
+      ],
+      "replies": [
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "action": "retry",
+      "passed": false,
+      "credits": 2
+    },
+    {
+      "world": "one_miss",
+      "queries": [
+        "receipt",
+        "receipt",
+        "receipt"
+      ],
+      "replies": [
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "action": "accept",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "one_miss",
+      "queries": [
+        "receipt",
+        "receipt",
+        "receipt"
+      ],
+      "replies": [
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "action": "retry",
+      "passed": false,
+      "credits": 2
+    },
+    {
+      "world": "two_misses",
+      "queries": [
+        "receipt",
+        "receipt",
+        "receipt"
+      ],
+      "replies": [
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "action": "accept",
+      "passed": true,
+      "credits": 1
+    },
+    {
+      "world": "two_misses",
+      "queries": [
+        "receipt",
+        "receipt",
+        "receipt"
+      ],
+      "replies": [
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "action": "retry",
+      "passed": false,
+      "credits": 2
+    }
+  ],
+  "decisions": [
+    {
+      "worlds": [
+        "aborted",
+        "retained"
+      ],
+      "horizon": 0,
+      "policy": {
+        "choice": "retry",
+        "branches": {}
+      },
+      "conflict": []
+    },
+    {
+      "worlds": [
+        "aborted",
+        "retained",
+        "visible"
+      ],
+      "horizon": 0,
+      "policy": null,
+      "conflict": [
+        "aborted",
+        "visible"
+      ]
+    },
+    {
+      "worlds": [
+        "aborted",
+        "retained",
+        "visible",
+        "one_miss"
+      ],
+      "horizon": 0,
+      "policy": null,
+      "conflict": [
+        "aborted",
+        "visible"
+      ]
+    },
+    {
+      "worlds": [
+        "aborted",
+        "retained",
+        "visible",
+        "one_miss",
+        "two_misses"
+      ],
+      "horizon": 0,
+      "policy": null,
+      "conflict": [
+        "aborted",
+        "visible"
+      ]
+    },
+    {
+      "worlds": [
+        "aborted",
+        "retained"
+      ],
+      "horizon": 1,
+      "policy": {
+        "choice": "retry",
+        "branches": {}
+      },
+      "conflict": []
+    },
+    {
+      "worlds": [
+        "aborted",
+        "retained",
+        "visible"
+      ],
+      "horizon": 1,
+      "policy": {
+        "choice": "status",
+        "branches": {
+          "missing": {
+            "choice": "retry",
+            "branches": {}
+          },
+          "found": {
+            "choice": "accept",
+            "branches": {}
+          }
+        }
+      },
+      "conflict": []
+    },
+    {
+      "worlds": [
+        "aborted",
+        "retained",
+        "visible",
+        "one_miss"
+      ],
+      "horizon": 1,
+      "policy": null,
+      "conflict": [
+        "aborted",
+        "one_miss"
+      ]
+    },
+    {
+      "worlds": [
+        "aborted",
+        "retained",
+        "visible",
+        "one_miss",
+        "two_misses"
+      ],
+      "horizon": 1,
+      "policy": null,
+      "conflict": [
+        "aborted",
+        "one_miss"
+      ]
+    },
+    {
+      "worlds": [
+        "aborted",
+        "retained"
+      ],
+      "horizon": 2,
+      "policy": {
+        "choice": "retry",
+        "branches": {}
+      },
+      "conflict": []
+    },
+    {
+      "worlds": [
+        "aborted",
+        "retained",
+        "visible"
+      ],
+      "horizon": 2,
+      "policy": {
+        "choice": "status",
+        "branches": {
+          "missing": {
+            "choice": "retry",
+            "branches": {}
+          },
+          "found": {
+            "choice": "accept",
+            "branches": {}
+          }
+        }
+      },
+      "conflict": []
+    },
+    {
+      "worlds": [
+        "aborted",
+        "retained",
+        "visible",
+        "one_miss"
+      ],
+      "horizon": 2,
+      "policy": {
+        "choice": "status",
+        "branches": {
+          "missing": {
+            "choice": "status",
+            "branches": {
+              "missing": {
+                "choice": "retry",
+                "branches": {}
+              },
+              "found": {
+                "choice": "accept",
+                "branches": {}
+              }
+            }
+          },
+          "found": {
+            "choice": "accept",
+            "branches": {}
+          }
+        }
+      },
+      "conflict": []
+    },
+    {
+      "worlds": [
+        "aborted",
+        "retained",
+        "visible",
+        "one_miss",
+        "two_misses"
+      ],
+      "horizon": 2,
+      "policy": null,
+      "conflict": [
+        "aborted",
+        "two_misses"
+      ]
+    },
+    {
+      "worlds": [
+        "aborted",
+        "retained"
+      ],
+      "horizon": 3,
+      "policy": {
+        "choice": "retry",
+        "branches": {}
+      },
+      "conflict": []
+    },
+    {
+      "worlds": [
+        "aborted",
+        "retained",
+        "visible"
+      ],
+      "horizon": 3,
+      "policy": {
+        "choice": "status",
+        "branches": {
+          "missing": {
+            "choice": "retry",
+            "branches": {}
+          },
+          "found": {
+            "choice": "accept",
+            "branches": {}
+          }
+        }
+      },
+      "conflict": []
+    },
+    {
+      "worlds": [
+        "aborted",
+        "retained",
+        "visible",
+        "one_miss"
+      ],
+      "horizon": 3,
+      "policy": {
+        "choice": "status",
+        "branches": {
+          "missing": {
+            "choice": "status",
+            "branches": {
+              "missing": {
+                "choice": "retry",
+                "branches": {}
+              },
+              "found": {
+                "choice": "accept",
+                "branches": {}
+              }
+            }
+          },
+          "found": {
+            "choice": "accept",
+            "branches": {}
+          }
+        }
+      },
+      "conflict": []
+    },
+    {
+      "worlds": [
+        "aborted",
+        "retained",
+        "visible",
+        "one_miss",
+        "two_misses"
+      ],
+      "horizon": 3,
+      "policy": {
+        "choice": "status",
+        "branches": {
+          "missing": {
+            "choice": "status",
+            "branches": {
+              "missing": {
+                "choice": "status",
+                "branches": {
+                  "missing": {
+                    "choice": "retry",
+                    "branches": {}
+                  },
+                  "found": {
+                    "choice": "accept",
+                    "branches": {}
+                  }
+                }
+              },
+              "found": {
+                "choice": "accept",
+                "branches": {}
+              }
+            }
+          },
+          "found": {
+            "choice": "accept",
+            "branches": {}
+          }
+        }
+      },
+      "conflict": []
+    }
+  ],
+  "executions": [
+    {
+      "world": "aborted",
+      "horizon": 0,
+      "events": [
+        {
+          "kind": "client",
+          "name": "R17 unknown",
+          "detail": ""
+        },
+        {
+          "kind": "action",
+          "name": "retry",
+          "detail": ""
+        }
+      ],
+      "credits": 1
+    },
+    {
+      "world": "retained",
+      "horizon": 0,
+      "events": [
+        {
+          "kind": "client",
+          "name": "R17 unknown",
+          "detail": ""
+        },
+        {
+          "kind": "action",
+          "name": "retry",
+          "detail": ""
+        }
+      ],
+      "credits": 1
+    },
+    {
+      "world": "aborted",
+      "horizon": 1,
+      "events": [
+        {
+          "kind": "client",
+          "name": "R17 unknown",
+          "detail": ""
+        },
+        {
+          "kind": "read",
+          "name": "status",
+          "detail": "missing"
+        },
+        {
+          "kind": "action",
+          "name": "retry",
+          "detail": ""
+        }
+      ],
+      "credits": 1
+    },
+    {
+      "world": "retained",
+      "horizon": 1,
+      "events": [
+        {
+          "kind": "client",
+          "name": "R17 unknown",
+          "detail": ""
+        },
+        {
+          "kind": "read",
+          "name": "status",
+          "detail": "missing"
+        },
+        {
+          "kind": "action",
+          "name": "retry",
+          "detail": ""
+        }
+      ],
+      "credits": 1
+    },
+    {
+      "world": "visible",
+      "horizon": 1,
+      "events": [
+        {
+          "kind": "client",
+          "name": "R17 unknown",
+          "detail": ""
+        },
+        {
+          "kind": "read",
+          "name": "status",
+          "detail": "found"
+        },
+        {
+          "kind": "action",
+          "name": "accept",
+          "detail": ""
+        }
+      ],
+      "credits": 1
+    },
+    {
+      "world": "aborted",
+      "horizon": 2,
+      "events": [
+        {
+          "kind": "client",
+          "name": "R17 unknown",
+          "detail": ""
+        },
+        {
+          "kind": "read",
+          "name": "status",
+          "detail": "missing"
+        },
+        {
+          "kind": "read",
+          "name": "status",
+          "detail": "missing"
+        },
+        {
+          "kind": "action",
+          "name": "retry",
+          "detail": ""
+        }
+      ],
+      "credits": 1
+    },
+    {
+      "world": "retained",
+      "horizon": 2,
+      "events": [
+        {
+          "kind": "client",
+          "name": "R17 unknown",
+          "detail": ""
+        },
+        {
+          "kind": "read",
+          "name": "status",
+          "detail": "missing"
+        },
+        {
+          "kind": "read",
+          "name": "status",
+          "detail": "missing"
+        },
+        {
+          "kind": "action",
+          "name": "retry",
+          "detail": ""
+        }
+      ],
+      "credits": 1
+    },
+    {
+      "world": "visible",
+      "horizon": 2,
+      "events": [
+        {
+          "kind": "client",
+          "name": "R17 unknown",
+          "detail": ""
+        },
+        {
+          "kind": "read",
+          "name": "status",
+          "detail": "found"
+        },
+        {
+          "kind": "action",
+          "name": "accept",
+          "detail": ""
+        }
+      ],
+      "credits": 1
+    },
+    {
+      "world": "one_miss",
+      "horizon": 2,
+      "events": [
+        {
+          "kind": "client",
+          "name": "R17 unknown",
+          "detail": ""
+        },
+        {
+          "kind": "read",
+          "name": "status",
+          "detail": "missing"
+        },
+        {
+          "kind": "read",
+          "name": "status",
+          "detail": "found"
+        },
+        {
+          "kind": "action",
+          "name": "accept",
+          "detail": ""
+        }
+      ],
+      "credits": 1
+    },
+    {
+      "world": "aborted",
+      "horizon": 3,
+      "events": [
+        {
+          "kind": "client",
+          "name": "R17 unknown",
+          "detail": ""
+        },
+        {
+          "kind": "read",
+          "name": "status",
+          "detail": "missing"
+        },
+        {
+          "kind": "read",
+          "name": "status",
+          "detail": "missing"
+        },
+        {
+          "kind": "read",
+          "name": "status",
+          "detail": "missing"
+        },
+        {
+          "kind": "action",
+          "name": "retry",
+          "detail": ""
+        }
+      ],
+      "credits": 1
+    },
+    {
+      "world": "retained",
+      "horizon": 3,
+      "events": [
+        {
+          "kind": "client",
+          "name": "R17 unknown",
+          "detail": ""
+        },
+        {
+          "kind": "read",
+          "name": "status",
+          "detail": "missing"
+        },
+        {
+          "kind": "read",
+          "name": "status",
+          "detail": "missing"
+        },
+        {
+          "kind": "read",
+          "name": "status",
+          "detail": "found"
+        },
+        {
+          "kind": "action",
+          "name": "accept",
+          "detail": ""
+        }
+      ],
+      "credits": 1
+    },
+    {
+      "world": "visible",
+      "horizon": 3,
+      "events": [
+        {
+          "kind": "client",
+          "name": "R17 unknown",
+          "detail": ""
+        },
+        {
+          "kind": "read",
+          "name": "status",
+          "detail": "found"
+        },
+        {
+          "kind": "action",
+          "name": "accept",
+          "detail": ""
+        }
+      ],
+      "credits": 1
+    },
+    {
+      "world": "one_miss",
+      "horizon": 3,
+      "events": [
+        {
+          "kind": "client",
+          "name": "R17 unknown",
+          "detail": ""
+        },
+        {
+          "kind": "read",
+          "name": "status",
+          "detail": "missing"
+        },
+        {
+          "kind": "read",
+          "name": "status",
+          "detail": "found"
+        },
+        {
+          "kind": "action",
+          "name": "accept",
+          "detail": ""
+        }
+      ],
+      "credits": 1
+    },
+    {
+      "world": "two_misses",
+      "horizon": 3,
+      "events": [
+        {
+          "kind": "client",
+          "name": "R17 unknown",
+          "detail": ""
+        },
+        {
+          "kind": "read",
+          "name": "status",
+          "detail": "missing"
+        },
+        {
+          "kind": "read",
+          "name": "status",
+          "detail": "missing"
+        },
+        {
+          "kind": "read",
+          "name": "status",
+          "detail": "found"
+        },
+        {
+          "kind": "action",
+          "name": "accept",
+          "detail": ""
+        }
+      ],
+      "credits": 1
+    }
+  ]
+}
