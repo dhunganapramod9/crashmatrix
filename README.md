@@ -115,6 +115,14 @@ the second status read also works with two reads. Only retention works with
 one. These conclusions cover the supplied histories and candidate changes.
 Use `--json` for the evidence behind each decision.
 
+### What if the original is still running?
+
+A retry can leave exactly one credit when recovery exits and two when the
+original finally commits. The [in-flight study](docs/inflight.md) tests the
+previous policy against that schedule and compares both audit times.
+Try `python -m crashmatrix diagnose evidence/inflight.json` to see why a
+check on the retry alone can fail.
+
 ## When a lost HTTP reply meets a crash
 
 [The HTTP example](examples/http_refund.py) sends a real POST to an ephemeral

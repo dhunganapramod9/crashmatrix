@@ -9,8 +9,8 @@ without owner review. Re-run hosted CI for each new branch.
 
 The [matched HTTP study](docs/contracts.md) tests key retention and bounded
 status visibility. Both interventions use scripted provider behavior.
-Test delayed original commits before applying the status rule to a provider
-with in-flight requests.
+The [in-flight study](docs/inflight.md) reproduces a late duplicate. Next
+test delayed admission, where a status barrier may miss the original.
 
 ## Next decisions
 
