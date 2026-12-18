@@ -1,0 +1,1996 @@
+{
+  "schema": 1,
+  "invariant": "R17 credits",
+  "expected": "1",
+  "worlds": [
+    "aborted",
+    "visible",
+    "lagged"
+  ],
+  "queries": [
+    "status",
+    "receipt"
+  ],
+  "actions": [
+    "accept",
+    "retry"
+  ],
+  "horizon": 2,
+  "contracts": {
+    "retain-key": "Keep the atomic operation receipt through the entire retry window.",
+    "bounded-status": "A committed operation is visible by the second status read."
+  },
+  "variants": [
+    {
+      "enabled": [],
+      "observations": [
+        {
+          "world": "aborted",
+          "queries": [],
+          "replies": [],
+          "action": "accept",
+          "observed": "0"
+        },
+        {
+          "world": "aborted",
+          "queries": [],
+          "replies": [],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "visible",
+          "queries": [],
+          "replies": [],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "visible",
+          "queries": [],
+          "replies": [],
+          "action": "retry",
+          "observed": "2"
+        },
+        {
+          "world": "lagged",
+          "queries": [],
+          "replies": [],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "lagged",
+          "queries": [],
+          "replies": [],
+          "action": "retry",
+          "observed": "2"
+        },
+        {
+          "world": "aborted",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "missing"
+          ],
+          "action": "accept",
+          "observed": "0"
+        },
+        {
+          "world": "aborted",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "missing"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "visible",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "found"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "visible",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "found"
+          ],
+          "action": "retry",
+          "observed": "2"
+        },
+        {
+          "world": "lagged",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "missing"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "lagged",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "missing"
+          ],
+          "action": "retry",
+          "observed": "2"
+        },
+        {
+          "world": "aborted",
+          "queries": [
+            "receipt"
+          ],
+          "replies": [
+            "missing"
+          ],
+          "action": "accept",
+          "observed": "0"
+        },
+        {
+          "world": "aborted",
+          "queries": [
+            "receipt"
+          ],
+          "replies": [
+            "missing"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "visible",
+          "queries": [
+            "receipt"
+          ],
+          "replies": [
+            "missing"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "visible",
+          "queries": [
+            "receipt"
+          ],
+          "replies": [
+            "missing"
+          ],
+          "action": "retry",
+          "observed": "2"
+        },
+        {
+          "world": "lagged",
+          "queries": [
+            "receipt"
+          ],
+          "replies": [
+            "missing"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "lagged",
+          "queries": [
+            "receipt"
+          ],
+          "replies": [
+            "missing"
+          ],
+          "action": "retry",
+          "observed": "2"
+        },
+        {
+          "world": "aborted",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "missing",
+            "missing"
+          ],
+          "action": "accept",
+          "observed": "0"
+        },
+        {
+          "world": "aborted",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "missing",
+            "missing"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "visible",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "found",
+            "found"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "visible",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "found",
+            "found"
+          ],
+          "action": "retry",
+          "observed": "2"
+        },
+        {
+          "world": "lagged",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "missing",
+            "missing"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "lagged",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "missing",
+            "missing"
+          ],
+          "action": "retry",
+          "observed": "2"
+        },
+        {
+          "world": "aborted",
+          "queries": [
+            "status",
+            "receipt"
+          ],
+          "replies": [
+            "missing",
+            "missing"
+          ],
+          "action": "accept",
+          "observed": "0"
+        },
+        {
+          "world": "aborted",
+          "queries": [
+            "status",
+            "receipt"
+          ],
+          "replies": [
+            "missing",
+            "missing"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "visible",
+          "queries": [
+            "status",
+            "receipt"
+          ],
+          "replies": [
+            "found",
+            "missing"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "visible",
+          "queries": [
+            "status",
+            "receipt"
+          ],
+          "replies": [
+            "found",
+            "missing"
+          ],
+          "action": "retry",
+          "observed": "2"
+        },
+        {
+          "world": "lagged",
+          "queries": [
+            "status",
+            "receipt"
+          ],
+          "replies": [
+            "missing",
+            "missing"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "lagged",
+          "queries": [
+            "status",
+            "receipt"
+          ],
+          "replies": [
+            "missing",
+            "missing"
+          ],
+          "action": "retry",
+          "observed": "2"
+        },
+        {
+          "world": "aborted",
+          "queries": [
+            "receipt",
+            "status"
+          ],
+          "replies": [
+            "missing",
+            "missing"
+          ],
+          "action": "accept",
+          "observed": "0"
+        },
+        {
+          "world": "aborted",
+          "queries": [
+            "receipt",
+            "status"
+          ],
+          "replies": [
+            "missing",
+            "missing"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "visible",
+          "queries": [
+            "receipt",
+            "status"
+          ],
+          "replies": [
+            "missing",
+            "found"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "visible",
+          "queries": [
+            "receipt",
+            "status"
+          ],
+          "replies": [
+            "missing",
+            "found"
+          ],
+          "action": "retry",
+          "observed": "2"
+        },
+        {
+          "world": "lagged",
+          "queries": [
+            "receipt",
+            "status"
+          ],
+          "replies": [
+            "missing",
+            "missing"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "lagged",
+          "queries": [
+            "receipt",
+            "status"
+          ],
+          "replies": [
+            "missing",
+            "missing"
+          ],
+          "action": "retry",
+          "observed": "2"
+        },
+        {
+          "world": "aborted",
+          "queries": [
+            "receipt",
+            "receipt"
+          ],
+          "replies": [
+            "missing",
+            "missing"
+          ],
+          "action": "accept",
+          "observed": "0"
+        },
+        {
+          "world": "aborted",
+          "queries": [
+            "receipt",
+            "receipt"
+          ],
+          "replies": [
+            "missing",
+            "missing"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "visible",
+          "queries": [
+            "receipt",
+            "receipt"
+          ],
+          "replies": [
+            "missing",
+            "missing"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "visible",
+          "queries": [
+            "receipt",
+            "receipt"
+          ],
+          "replies": [
+            "missing",
+            "missing"
+          ],
+          "action": "retry",
+          "observed": "2"
+        },
+        {
+          "world": "lagged",
+          "queries": [
+            "receipt",
+            "receipt"
+          ],
+          "replies": [
+            "missing",
+            "missing"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "lagged",
+          "queries": [
+            "receipt",
+            "receipt"
+          ],
+          "replies": [
+            "missing",
+            "missing"
+          ],
+          "action": "retry",
+          "observed": "2"
+        }
+      ]
+    },
+    {
+      "enabled": [
+        "retain-key"
+      ],
+      "observations": [
+        {
+          "world": "aborted",
+          "queries": [],
+          "replies": [],
+          "action": "accept",
+          "observed": "0"
+        },
+        {
+          "world": "aborted",
+          "queries": [],
+          "replies": [],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "visible",
+          "queries": [],
+          "replies": [],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "visible",
+          "queries": [],
+          "replies": [],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "lagged",
+          "queries": [],
+          "replies": [],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "lagged",
+          "queries": [],
+          "replies": [],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "aborted",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "missing"
+          ],
+          "action": "accept",
+          "observed": "0"
+        },
+        {
+          "world": "aborted",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "missing"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "visible",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "found"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "visible",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "found"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "lagged",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "missing"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "lagged",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "missing"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "aborted",
+          "queries": [
+            "receipt"
+          ],
+          "replies": [
+            "missing"
+          ],
+          "action": "accept",
+          "observed": "0"
+        },
+        {
+          "world": "aborted",
+          "queries": [
+            "receipt"
+          ],
+          "replies": [
+            "missing"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "visible",
+          "queries": [
+            "receipt"
+          ],
+          "replies": [
+            "found"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "visible",
+          "queries": [
+            "receipt"
+          ],
+          "replies": [
+            "found"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "lagged",
+          "queries": [
+            "receipt"
+          ],
+          "replies": [
+            "found"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "lagged",
+          "queries": [
+            "receipt"
+          ],
+          "replies": [
+            "found"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "aborted",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "missing",
+            "missing"
+          ],
+          "action": "accept",
+          "observed": "0"
+        },
+        {
+          "world": "aborted",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "missing",
+            "missing"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "visible",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "found",
+            "found"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "visible",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "found",
+            "found"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "lagged",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "missing",
+            "missing"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "lagged",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "missing",
+            "missing"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "aborted",
+          "queries": [
+            "status",
+            "receipt"
+          ],
+          "replies": [
+            "missing",
+            "missing"
+          ],
+          "action": "accept",
+          "observed": "0"
+        },
+        {
+          "world": "aborted",
+          "queries": [
+            "status",
+            "receipt"
+          ],
+          "replies": [
+            "missing",
+            "missing"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "visible",
+          "queries": [
+            "status",
+            "receipt"
+          ],
+          "replies": [
+            "found",
+            "found"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "visible",
+          "queries": [
+            "status",
+            "receipt"
+          ],
+          "replies": [
+            "found",
+            "found"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "lagged",
+          "queries": [
+            "status",
+            "receipt"
+          ],
+          "replies": [
+            "missing",
+            "found"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "lagged",
+          "queries": [
+            "status",
+            "receipt"
+          ],
+          "replies": [
+            "missing",
+            "found"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "aborted",
+          "queries": [
+            "receipt",
+            "status"
+          ],
+          "replies": [
+            "missing",
+            "missing"
+          ],
+          "action": "accept",
+          "observed": "0"
+        },
+        {
+          "world": "aborted",
+          "queries": [
+            "receipt",
+            "status"
+          ],
+          "replies": [
+            "missing",
+            "missing"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "visible",
+          "queries": [
+            "receipt",
+            "status"
+          ],
+          "replies": [
+            "found",
+            "found"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "visible",
+          "queries": [
+            "receipt",
+            "status"
+          ],
+          "replies": [
+            "found",
+            "found"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "lagged",
+          "queries": [
+            "receipt",
+            "status"
+          ],
+          "replies": [
+            "found",
+            "missing"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "lagged",
+          "queries": [
+            "receipt",
+            "status"
+          ],
+          "replies": [
+            "found",
+            "missing"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "aborted",
+          "queries": [
+            "receipt",
+            "receipt"
+          ],
+          "replies": [
+            "missing",
+            "missing"
+          ],
+          "action": "accept",
+          "observed": "0"
+        },
+        {
+          "world": "aborted",
+          "queries": [
+            "receipt",
+            "receipt"
+          ],
+          "replies": [
+            "missing",
+            "missing"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "visible",
+          "queries": [
+            "receipt",
+            "receipt"
+          ],
+          "replies": [
+            "found",
+            "found"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "visible",
+          "queries": [
+            "receipt",
+            "receipt"
+          ],
+          "replies": [
+            "found",
+            "found"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "lagged",
+          "queries": [
+            "receipt",
+            "receipt"
+          ],
+          "replies": [
+            "found",
+            "found"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "lagged",
+          "queries": [
+            "receipt",
+            "receipt"
+          ],
+          "replies": [
+            "found",
+            "found"
+          ],
+          "action": "retry",
+          "observed": "1"
+        }
+      ]
+    },
+    {
+      "enabled": [
+        "bounded-status"
+      ],
+      "observations": [
+        {
+          "world": "aborted",
+          "queries": [],
+          "replies": [],
+          "action": "accept",
+          "observed": "0"
+        },
+        {
+          "world": "aborted",
+          "queries": [],
+          "replies": [],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "visible",
+          "queries": [],
+          "replies": [],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "visible",
+          "queries": [],
+          "replies": [],
+          "action": "retry",
+          "observed": "2"
+        },
+        {
+          "world": "lagged",
+          "queries": [],
+          "replies": [],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "lagged",
+          "queries": [],
+          "replies": [],
+          "action": "retry",
+          "observed": "2"
+        },
+        {
+          "world": "aborted",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "missing"
+          ],
+          "action": "accept",
+          "observed": "0"
+        },
+        {
+          "world": "aborted",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "missing"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "visible",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "found"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "visible",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "found"
+          ],
+          "action": "retry",
+          "observed": "2"
+        },
+        {
+          "world": "lagged",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "missing"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "lagged",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "missing"
+          ],
+          "action": "retry",
+          "observed": "2"
+        },
+        {
+          "world": "aborted",
+          "queries": [
+            "receipt"
+          ],
+          "replies": [
+            "missing"
+          ],
+          "action": "accept",
+          "observed": "0"
+        },
+        {
+          "world": "aborted",
+          "queries": [
+            "receipt"
+          ],
+          "replies": [
+            "missing"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "visible",
+          "queries": [
+            "receipt"
+          ],
+          "replies": [
+            "missing"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "visible",
+          "queries": [
+            "receipt"
+          ],
+          "replies": [
+            "missing"
+          ],
+          "action": "retry",
+          "observed": "2"
+        },
+        {
+          "world": "lagged",
+          "queries": [
+            "receipt"
+          ],
+          "replies": [
+            "missing"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "lagged",
+          "queries": [
+            "receipt"
+          ],
+          "replies": [
+            "missing"
+          ],
+          "action": "retry",
+          "observed": "2"
+        },
+        {
+          "world": "aborted",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "missing",
+            "missing"
+          ],
+          "action": "accept",
+          "observed": "0"
+        },
+        {
+          "world": "aborted",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "missing",
+            "missing"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "visible",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "found",
+            "found"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "visible",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "found",
+            "found"
+          ],
+          "action": "retry",
+          "observed": "2"
+        },
+        {
+          "world": "lagged",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "missing",
+            "found"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "lagged",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "missing",
+            "found"
+          ],
+          "action": "retry",
+          "observed": "2"
+        },
+        {
+          "world": "aborted",
+          "queries": [
+            "status",
+            "receipt"
+          ],
+          "replies": [
+            "missing",
+            "missing"
+          ],
+          "action": "accept",
+          "observed": "0"
+        },
+        {
+          "world": "aborted",
+          "queries": [
+            "status",
+            "receipt"
+          ],
+          "replies": [
+            "missing",
+            "missing"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "visible",
+          "queries": [
+            "status",
+            "receipt"
+          ],
+          "replies": [
+            "found",
+            "missing"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "visible",
+          "queries": [
+            "status",
+            "receipt"
+          ],
+          "replies": [
+            "found",
+            "missing"
+          ],
+          "action": "retry",
+          "observed": "2"
+        },
+        {
+          "world": "lagged",
+          "queries": [
+            "status",
+            "receipt"
+          ],
+          "replies": [
+            "missing",
+            "missing"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "lagged",
+          "queries": [
+            "status",
+            "receipt"
+          ],
+          "replies": [
+            "missing",
+            "missing"
+          ],
+          "action": "retry",
+          "observed": "2"
+        },
+        {
+          "world": "aborted",
+          "queries": [
+            "receipt",
+            "status"
+          ],
+          "replies": [
+            "missing",
+            "missing"
+          ],
+          "action": "accept",
+          "observed": "0"
+        },
+        {
+          "world": "aborted",
+          "queries": [
+            "receipt",
+            "status"
+          ],
+          "replies": [
+            "missing",
+            "missing"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "visible",
+          "queries": [
+            "receipt",
+            "status"
+          ],
+          "replies": [
+            "missing",
+            "found"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "visible",
+          "queries": [
+            "receipt",
+            "status"
+          ],
+          "replies": [
+            "missing",
+            "found"
+          ],
+          "action": "retry",
+          "observed": "2"
+        },
+        {
+          "world": "lagged",
+          "queries": [
+            "receipt",
+            "status"
+          ],
+          "replies": [
+            "missing",
+            "missing"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "lagged",
+          "queries": [
+            "receipt",
+            "status"
+          ],
+          "replies": [
+            "missing",
+            "missing"
+          ],
+          "action": "retry",
+          "observed": "2"
+        },
+        {
+          "world": "aborted",
+          "queries": [
+            "receipt",
+            "receipt"
+          ],
+          "replies": [
+            "missing",
+            "missing"
+          ],
+          "action": "accept",
+          "observed": "0"
+        },
+        {
+          "world": "aborted",
+          "queries": [
+            "receipt",
+            "receipt"
+          ],
+          "replies": [
+            "missing",
+            "missing"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "visible",
+          "queries": [
+            "receipt",
+            "receipt"
+          ],
+          "replies": [
+            "missing",
+            "missing"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "visible",
+          "queries": [
+            "receipt",
+            "receipt"
+          ],
+          "replies": [
+            "missing",
+            "missing"
+          ],
+          "action": "retry",
+          "observed": "2"
+        },
+        {
+          "world": "lagged",
+          "queries": [
+            "receipt",
+            "receipt"
+          ],
+          "replies": [
+            "missing",
+            "missing"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "lagged",
+          "queries": [
+            "receipt",
+            "receipt"
+          ],
+          "replies": [
+            "missing",
+            "missing"
+          ],
+          "action": "retry",
+          "observed": "2"
+        }
+      ]
+    },
+    {
+      "enabled": [
+        "retain-key",
+        "bounded-status"
+      ],
+      "observations": [
+        {
+          "world": "aborted",
+          "queries": [],
+          "replies": [],
+          "action": "accept",
+          "observed": "0"
+        },
+        {
+          "world": "aborted",
+          "queries": [],
+          "replies": [],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "visible",
+          "queries": [],
+          "replies": [],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "visible",
+          "queries": [],
+          "replies": [],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "lagged",
+          "queries": [],
+          "replies": [],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "lagged",
+          "queries": [],
+          "replies": [],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "aborted",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "missing"
+          ],
+          "action": "accept",
+          "observed": "0"
+        },
+        {
+          "world": "aborted",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "missing"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "visible",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "found"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "visible",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "found"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "lagged",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "missing"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "lagged",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "missing"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "aborted",
+          "queries": [
+            "receipt"
+          ],
+          "replies": [
+            "missing"
+          ],
+          "action": "accept",
+          "observed": "0"
+        },
+        {
+          "world": "aborted",
+          "queries": [
+            "receipt"
+          ],
+          "replies": [
+            "missing"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "visible",
+          "queries": [
+            "receipt"
+          ],
+          "replies": [
+            "found"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "visible",
+          "queries": [
+            "receipt"
+          ],
+          "replies": [
+            "found"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "lagged",
+          "queries": [
+            "receipt"
+          ],
+          "replies": [
+            "found"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "lagged",
+          "queries": [
+            "receipt"
+          ],
+          "replies": [
+            "found"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "aborted",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "missing",
+            "missing"
+          ],
+          "action": "accept",
+          "observed": "0"
+        },
+        {
+          "world": "aborted",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "missing",
+            "missing"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "visible",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "found",
+            "found"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "visible",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "found",
+            "found"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "lagged",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "missing",
+            "found"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "lagged",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "missing",
+            "found"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "aborted",
+          "queries": [
+            "status",
+            "receipt"
+          ],
+          "replies": [
+            "missing",
+            "missing"
+          ],
+          "action": "accept",
+          "observed": "0"
+        },
+        {
+          "world": "aborted",
+          "queries": [
+            "status",
+            "receipt"
+          ],
+          "replies": [
+            "missing",
+            "missing"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "visible",
+          "queries": [
+            "status",
+            "receipt"
+          ],
+          "replies": [
+            "found",
+            "found"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "visible",
+          "queries": [
+            "status",
+            "receipt"
+          ],
+          "replies": [
+            "found",
+            "found"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "lagged",
+          "queries": [
+            "status",
+            "receipt"
+          ],
+          "replies": [
+            "missing",
+            "found"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "lagged",
+          "queries": [
+            "status",
+            "receipt"
+          ],
+          "replies": [
+            "missing",
+            "found"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "aborted",
+          "queries": [
+            "receipt",
+            "status"
+          ],
+          "replies": [
+            "missing",
+            "missing"
+          ],
+          "action": "accept",
+          "observed": "0"
+        },
+        {
+          "world": "aborted",
+          "queries": [
+            "receipt",
+            "status"
+          ],
+          "replies": [
+            "missing",
+            "missing"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "visible",
+          "queries": [
+            "receipt",
+            "status"
+          ],
+          "replies": [
+            "found",
+            "found"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "visible",
+          "queries": [
+            "receipt",
+            "status"
+          ],
+          "replies": [
+            "found",
+            "found"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "lagged",
+          "queries": [
+            "receipt",
+            "status"
+          ],
+          "replies": [
+            "found",
+            "missing"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "lagged",
+          "queries": [
+            "receipt",
+            "status"
+          ],
+          "replies": [
+            "found",
+            "missing"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "aborted",
+          "queries": [
+            "receipt",
+            "receipt"
+          ],
+          "replies": [
+            "missing",
+            "missing"
+          ],
+          "action": "accept",
+          "observed": "0"
+        },
+        {
+          "world": "aborted",
+          "queries": [
+            "receipt",
+            "receipt"
+          ],
+          "replies": [
+            "missing",
+            "missing"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "visible",
+          "queries": [
+            "receipt",
+            "receipt"
+          ],
+          "replies": [
+            "found",
+            "found"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "visible",
+          "queries": [
+            "receipt",
+            "receipt"
+          ],
+          "replies": [
+            "found",
+            "found"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "lagged",
+          "queries": [
+            "receipt",
+            "receipt"
+          ],
+          "replies": [
+            "found",
+            "found"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "lagged",
+          "queries": [
+            "receipt",
+            "receipt"
+          ],
+          "replies": [
+            "found",
+            "found"
+          ],
+          "action": "retry",
+          "observed": "1"
+        }
+      ]
+    }
+  ]
+}
