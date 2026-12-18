@@ -98,6 +98,31 @@ python examples/verify_ambiguity.py evidence/ambiguity.json
 python -m examples.ambiguity fresh.json
 ```
 
+## Which provider guarantee would make recovery possible?
+
+```sh
+python -m crashmatrix diagnose evidence/contracts.json
+python -m crashmatrix diagnose evidence/contracts.json --reads 1
+```
+
+Both commands exit 1 because the original provider fails. After a lost reply,
+an aborted request and a committed credit with an expired receipt can look
+identical. Accepting risks zero credits. Retrying risks two.
+
+Across 168 [matched trials](docs/contracts.md), keeping the idempotency key
+through the retry window makes immediate retry safe. Guaranteed visibility by
+the second status read also works with two reads. Only retention works with
+one. These conclusions cover the supplied histories and candidate changes.
+Use `--json` for the evidence behind each decision.
+
+### What if the original is still running?
+
+A retry can leave exactly one credit when recovery exits and two when the
+original finally commits. The [in-flight study](docs/inflight.md) tests the
+previous policy against that schedule and compares both audit times.
+Try `python -m crashmatrix diagnose evidence/inflight.json` to see why a
+check on the retry alone can fail.
+
 ## When a lost HTTP reply meets a crash
 
 [The HTTP example](examples/http_refund.py) sends a real POST to an ephemeral

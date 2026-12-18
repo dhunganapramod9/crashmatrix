@@ -62,6 +62,14 @@ for regression checks. The v0.1 positional command `crashmatrix job.py
 | 4 | Exploration incomplete or minimization budget limited. Overrides 1. |
 | 5 | Replay, prefix or repeated observation divergence |
 
+### Contract diagnosis
+
+`crashmatrix diagnose STUDY [--reads N] [--budget N] [--json]` reads a
+[contract study](contracts.md), a separate input from a failure artifact.
+Exit 0 means the baseline has a policy. Exit 1 means it has none within the
+read bound, even if a measured change succeeds. Invalid data exits 2 and an
+exhausted search exits 4 without recommendations.
+
 ## Artifact schema 1
 
 Read [a complete instance](../evidence/minimized.json). The scenario version is

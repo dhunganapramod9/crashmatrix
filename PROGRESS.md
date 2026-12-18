@@ -5,6 +5,13 @@ for the verification record, docs/architecture.md for the fault boundary and
 evidence/ for intentionally failing fixtures. Do not publish from this tree
 without owner review. Re-run hosted CI for each new branch.
 
+## Contract diagnosis
+
+The [matched HTTP study](docs/contracts.md) tests key retention and bounded
+status visibility. Both interventions use scripted provider behavior.
+The [in-flight study](docs/inflight.md) reproduces a late duplicate. Next
+test delayed admission, where a status barrier may miss the original.
+
 ## Next decisions
 
 1. **v0.3** The local HTTP example now covers a post-commit disconnect,

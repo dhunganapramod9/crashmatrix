@@ -1,0 +1,2566 @@
+{
+  "schema": 1,
+  "expected": "1",
+  "worlds": [
+    "aborted",
+    "after-recovery",
+    "before-retry",
+    "before-read-1",
+    "before-read-2"
+  ],
+  "queries": [
+    "status"
+  ],
+  "actions": [
+    "accept",
+    "retry"
+  ],
+  "horizon": 2,
+  "contracts": {
+    "join": "Status waits for the original operation to settle before reading.",
+    "retry-check": "The retry checks the retained key atomically with its effect.",
+    "original-check": "The original rechecks the key atomically at commit."
+  },
+  "invariant": "R17 credits after settlement",
+  "variants": [
+    {
+      "enabled": [],
+      "observations": [
+        {
+          "world": "aborted",
+          "queries": [],
+          "replies": [],
+          "action": "accept",
+          "observed": "0"
+        },
+        {
+          "world": "aborted",
+          "queries": [],
+          "replies": [],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "after-recovery",
+          "queries": [],
+          "replies": [],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "after-recovery",
+          "queries": [],
+          "replies": [],
+          "action": "retry",
+          "observed": "2"
+        },
+        {
+          "world": "before-retry",
+          "queries": [],
+          "replies": [],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "before-retry",
+          "queries": [],
+          "replies": [],
+          "action": "retry",
+          "observed": "2"
+        },
+        {
+          "world": "before-read-1",
+          "queries": [],
+          "replies": [],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "before-read-1",
+          "queries": [],
+          "replies": [],
+          "action": "retry",
+          "observed": "2"
+        },
+        {
+          "world": "before-read-2",
+          "queries": [],
+          "replies": [],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "before-read-2",
+          "queries": [],
+          "replies": [],
+          "action": "retry",
+          "observed": "2"
+        },
+        {
+          "world": "aborted",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "missing"
+          ],
+          "action": "accept",
+          "observed": "0"
+        },
+        {
+          "world": "aborted",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "missing"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "after-recovery",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "missing"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "after-recovery",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "missing"
+          ],
+          "action": "retry",
+          "observed": "2"
+        },
+        {
+          "world": "before-retry",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "missing"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "before-retry",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "missing"
+          ],
+          "action": "retry",
+          "observed": "2"
+        },
+        {
+          "world": "before-read-1",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "found"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "before-read-1",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "found"
+          ],
+          "action": "retry",
+          "observed": "2"
+        },
+        {
+          "world": "before-read-2",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "missing"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "before-read-2",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "missing"
+          ],
+          "action": "retry",
+          "observed": "2"
+        },
+        {
+          "world": "aborted",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "missing",
+            "missing"
+          ],
+          "action": "accept",
+          "observed": "0"
+        },
+        {
+          "world": "aborted",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "missing",
+            "missing"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "after-recovery",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "missing",
+            "missing"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "after-recovery",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "missing",
+            "missing"
+          ],
+          "action": "retry",
+          "observed": "2"
+        },
+        {
+          "world": "before-retry",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "missing",
+            "missing"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "before-retry",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "missing",
+            "missing"
+          ],
+          "action": "retry",
+          "observed": "2"
+        },
+        {
+          "world": "before-read-1",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "found",
+            "found"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "before-read-1",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "found",
+            "found"
+          ],
+          "action": "retry",
+          "observed": "2"
+        },
+        {
+          "world": "before-read-2",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "missing",
+            "found"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "before-read-2",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "missing",
+            "found"
+          ],
+          "action": "retry",
+          "observed": "2"
+        }
+      ]
+    },
+    {
+      "enabled": [
+        "join"
+      ],
+      "observations": [
+        {
+          "world": "aborted",
+          "queries": [],
+          "replies": [],
+          "action": "accept",
+          "observed": "0"
+        },
+        {
+          "world": "aborted",
+          "queries": [],
+          "replies": [],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "after-recovery",
+          "queries": [],
+          "replies": [],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "after-recovery",
+          "queries": [],
+          "replies": [],
+          "action": "retry",
+          "observed": "2"
+        },
+        {
+          "world": "before-retry",
+          "queries": [],
+          "replies": [],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "before-retry",
+          "queries": [],
+          "replies": [],
+          "action": "retry",
+          "observed": "2"
+        },
+        {
+          "world": "before-read-1",
+          "queries": [],
+          "replies": [],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "before-read-1",
+          "queries": [],
+          "replies": [],
+          "action": "retry",
+          "observed": "2"
+        },
+        {
+          "world": "before-read-2",
+          "queries": [],
+          "replies": [],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "before-read-2",
+          "queries": [],
+          "replies": [],
+          "action": "retry",
+          "observed": "2"
+        },
+        {
+          "world": "aborted",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "missing"
+          ],
+          "action": "accept",
+          "observed": "0"
+        },
+        {
+          "world": "aborted",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "missing"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "after-recovery",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "found"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "after-recovery",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "found"
+          ],
+          "action": "retry",
+          "observed": "2"
+        },
+        {
+          "world": "before-retry",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "found"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "before-retry",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "found"
+          ],
+          "action": "retry",
+          "observed": "2"
+        },
+        {
+          "world": "before-read-1",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "found"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "before-read-1",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "found"
+          ],
+          "action": "retry",
+          "observed": "2"
+        },
+        {
+          "world": "before-read-2",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "found"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "before-read-2",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "found"
+          ],
+          "action": "retry",
+          "observed": "2"
+        },
+        {
+          "world": "aborted",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "missing",
+            "missing"
+          ],
+          "action": "accept",
+          "observed": "0"
+        },
+        {
+          "world": "aborted",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "missing",
+            "missing"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "after-recovery",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "found",
+            "found"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "after-recovery",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "found",
+            "found"
+          ],
+          "action": "retry",
+          "observed": "2"
+        },
+        {
+          "world": "before-retry",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "found",
+            "found"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "before-retry",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "found",
+            "found"
+          ],
+          "action": "retry",
+          "observed": "2"
+        },
+        {
+          "world": "before-read-1",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "found",
+            "found"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "before-read-1",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "found",
+            "found"
+          ],
+          "action": "retry",
+          "observed": "2"
+        },
+        {
+          "world": "before-read-2",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "found",
+            "found"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "before-read-2",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "found",
+            "found"
+          ],
+          "action": "retry",
+          "observed": "2"
+        }
+      ]
+    },
+    {
+      "enabled": [
+        "retry-check"
+      ],
+      "observations": [
+        {
+          "world": "aborted",
+          "queries": [],
+          "replies": [],
+          "action": "accept",
+          "observed": "0"
+        },
+        {
+          "world": "aborted",
+          "queries": [],
+          "replies": [],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "after-recovery",
+          "queries": [],
+          "replies": [],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "after-recovery",
+          "queries": [],
+          "replies": [],
+          "action": "retry",
+          "observed": "2"
+        },
+        {
+          "world": "before-retry",
+          "queries": [],
+          "replies": [],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "before-retry",
+          "queries": [],
+          "replies": [],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "before-read-1",
+          "queries": [],
+          "replies": [],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "before-read-1",
+          "queries": [],
+          "replies": [],
+          "action": "retry",
+          "observed": "2"
+        },
+        {
+          "world": "before-read-2",
+          "queries": [],
+          "replies": [],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "before-read-2",
+          "queries": [],
+          "replies": [],
+          "action": "retry",
+          "observed": "2"
+        },
+        {
+          "world": "aborted",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "missing"
+          ],
+          "action": "accept",
+          "observed": "0"
+        },
+        {
+          "world": "aborted",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "missing"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "after-recovery",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "missing"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "after-recovery",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "missing"
+          ],
+          "action": "retry",
+          "observed": "2"
+        },
+        {
+          "world": "before-retry",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "missing"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "before-retry",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "missing"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "before-read-1",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "found"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "before-read-1",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "found"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "before-read-2",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "missing"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "before-read-2",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "missing"
+          ],
+          "action": "retry",
+          "observed": "2"
+        },
+        {
+          "world": "aborted",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "missing",
+            "missing"
+          ],
+          "action": "accept",
+          "observed": "0"
+        },
+        {
+          "world": "aborted",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "missing",
+            "missing"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "after-recovery",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "missing",
+            "missing"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "after-recovery",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "missing",
+            "missing"
+          ],
+          "action": "retry",
+          "observed": "2"
+        },
+        {
+          "world": "before-retry",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "missing",
+            "missing"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "before-retry",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "missing",
+            "missing"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "before-read-1",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "found",
+            "found"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "before-read-1",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "found",
+            "found"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "before-read-2",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "missing",
+            "found"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "before-read-2",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "missing",
+            "found"
+          ],
+          "action": "retry",
+          "observed": "1"
+        }
+      ]
+    },
+    {
+      "enabled": [
+        "original-check"
+      ],
+      "observations": [
+        {
+          "world": "aborted",
+          "queries": [],
+          "replies": [],
+          "action": "accept",
+          "observed": "0"
+        },
+        {
+          "world": "aborted",
+          "queries": [],
+          "replies": [],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "after-recovery",
+          "queries": [],
+          "replies": [],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "after-recovery",
+          "queries": [],
+          "replies": [],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "before-retry",
+          "queries": [],
+          "replies": [],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "before-retry",
+          "queries": [],
+          "replies": [],
+          "action": "retry",
+          "observed": "2"
+        },
+        {
+          "world": "before-read-1",
+          "queries": [],
+          "replies": [],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "before-read-1",
+          "queries": [],
+          "replies": [],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "before-read-2",
+          "queries": [],
+          "replies": [],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "before-read-2",
+          "queries": [],
+          "replies": [],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "aborted",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "missing"
+          ],
+          "action": "accept",
+          "observed": "0"
+        },
+        {
+          "world": "aborted",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "missing"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "after-recovery",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "missing"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "after-recovery",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "missing"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "before-retry",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "missing"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "before-retry",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "missing"
+          ],
+          "action": "retry",
+          "observed": "2"
+        },
+        {
+          "world": "before-read-1",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "found"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "before-read-1",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "found"
+          ],
+          "action": "retry",
+          "observed": "2"
+        },
+        {
+          "world": "before-read-2",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "missing"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "before-read-2",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "missing"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "aborted",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "missing",
+            "missing"
+          ],
+          "action": "accept",
+          "observed": "0"
+        },
+        {
+          "world": "aborted",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "missing",
+            "missing"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "after-recovery",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "missing",
+            "missing"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "after-recovery",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "missing",
+            "missing"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "before-retry",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "missing",
+            "missing"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "before-retry",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "missing",
+            "missing"
+          ],
+          "action": "retry",
+          "observed": "2"
+        },
+        {
+          "world": "before-read-1",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "found",
+            "found"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "before-read-1",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "found",
+            "found"
+          ],
+          "action": "retry",
+          "observed": "2"
+        },
+        {
+          "world": "before-read-2",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "missing",
+            "found"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "before-read-2",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "missing",
+            "found"
+          ],
+          "action": "retry",
+          "observed": "2"
+        }
+      ]
+    },
+    {
+      "enabled": [
+        "join",
+        "retry-check"
+      ],
+      "observations": [
+        {
+          "world": "aborted",
+          "queries": [],
+          "replies": [],
+          "action": "accept",
+          "observed": "0"
+        },
+        {
+          "world": "aborted",
+          "queries": [],
+          "replies": [],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "after-recovery",
+          "queries": [],
+          "replies": [],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "after-recovery",
+          "queries": [],
+          "replies": [],
+          "action": "retry",
+          "observed": "2"
+        },
+        {
+          "world": "before-retry",
+          "queries": [],
+          "replies": [],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "before-retry",
+          "queries": [],
+          "replies": [],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "before-read-1",
+          "queries": [],
+          "replies": [],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "before-read-1",
+          "queries": [],
+          "replies": [],
+          "action": "retry",
+          "observed": "2"
+        },
+        {
+          "world": "before-read-2",
+          "queries": [],
+          "replies": [],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "before-read-2",
+          "queries": [],
+          "replies": [],
+          "action": "retry",
+          "observed": "2"
+        },
+        {
+          "world": "aborted",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "missing"
+          ],
+          "action": "accept",
+          "observed": "0"
+        },
+        {
+          "world": "aborted",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "missing"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "after-recovery",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "found"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "after-recovery",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "found"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "before-retry",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "found"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "before-retry",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "found"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "before-read-1",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "found"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "before-read-1",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "found"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "before-read-2",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "found"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "before-read-2",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "found"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "aborted",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "missing",
+            "missing"
+          ],
+          "action": "accept",
+          "observed": "0"
+        },
+        {
+          "world": "aborted",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "missing",
+            "missing"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "after-recovery",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "found",
+            "found"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "after-recovery",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "found",
+            "found"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "before-retry",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "found",
+            "found"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "before-retry",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "found",
+            "found"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "before-read-1",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "found",
+            "found"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "before-read-1",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "found",
+            "found"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "before-read-2",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "found",
+            "found"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "before-read-2",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "found",
+            "found"
+          ],
+          "action": "retry",
+          "observed": "1"
+        }
+      ]
+    },
+    {
+      "enabled": [
+        "join",
+        "original-check"
+      ],
+      "observations": [
+        {
+          "world": "aborted",
+          "queries": [],
+          "replies": [],
+          "action": "accept",
+          "observed": "0"
+        },
+        {
+          "world": "aborted",
+          "queries": [],
+          "replies": [],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "after-recovery",
+          "queries": [],
+          "replies": [],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "after-recovery",
+          "queries": [],
+          "replies": [],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "before-retry",
+          "queries": [],
+          "replies": [],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "before-retry",
+          "queries": [],
+          "replies": [],
+          "action": "retry",
+          "observed": "2"
+        },
+        {
+          "world": "before-read-1",
+          "queries": [],
+          "replies": [],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "before-read-1",
+          "queries": [],
+          "replies": [],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "before-read-2",
+          "queries": [],
+          "replies": [],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "before-read-2",
+          "queries": [],
+          "replies": [],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "aborted",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "missing"
+          ],
+          "action": "accept",
+          "observed": "0"
+        },
+        {
+          "world": "aborted",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "missing"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "after-recovery",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "found"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "after-recovery",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "found"
+          ],
+          "action": "retry",
+          "observed": "2"
+        },
+        {
+          "world": "before-retry",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "found"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "before-retry",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "found"
+          ],
+          "action": "retry",
+          "observed": "2"
+        },
+        {
+          "world": "before-read-1",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "found"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "before-read-1",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "found"
+          ],
+          "action": "retry",
+          "observed": "2"
+        },
+        {
+          "world": "before-read-2",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "found"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "before-read-2",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "found"
+          ],
+          "action": "retry",
+          "observed": "2"
+        },
+        {
+          "world": "aborted",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "missing",
+            "missing"
+          ],
+          "action": "accept",
+          "observed": "0"
+        },
+        {
+          "world": "aborted",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "missing",
+            "missing"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "after-recovery",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "found",
+            "found"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "after-recovery",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "found",
+            "found"
+          ],
+          "action": "retry",
+          "observed": "2"
+        },
+        {
+          "world": "before-retry",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "found",
+            "found"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "before-retry",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "found",
+            "found"
+          ],
+          "action": "retry",
+          "observed": "2"
+        },
+        {
+          "world": "before-read-1",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "found",
+            "found"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "before-read-1",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "found",
+            "found"
+          ],
+          "action": "retry",
+          "observed": "2"
+        },
+        {
+          "world": "before-read-2",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "found",
+            "found"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "before-read-2",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "found",
+            "found"
+          ],
+          "action": "retry",
+          "observed": "2"
+        }
+      ]
+    },
+    {
+      "enabled": [
+        "retry-check",
+        "original-check"
+      ],
+      "observations": [
+        {
+          "world": "aborted",
+          "queries": [],
+          "replies": [],
+          "action": "accept",
+          "observed": "0"
+        },
+        {
+          "world": "aborted",
+          "queries": [],
+          "replies": [],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "after-recovery",
+          "queries": [],
+          "replies": [],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "after-recovery",
+          "queries": [],
+          "replies": [],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "before-retry",
+          "queries": [],
+          "replies": [],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "before-retry",
+          "queries": [],
+          "replies": [],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "before-read-1",
+          "queries": [],
+          "replies": [],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "before-read-1",
+          "queries": [],
+          "replies": [],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "before-read-2",
+          "queries": [],
+          "replies": [],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "before-read-2",
+          "queries": [],
+          "replies": [],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "aborted",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "missing"
+          ],
+          "action": "accept",
+          "observed": "0"
+        },
+        {
+          "world": "aborted",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "missing"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "after-recovery",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "missing"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "after-recovery",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "missing"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "before-retry",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "missing"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "before-retry",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "missing"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "before-read-1",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "found"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "before-read-1",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "found"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "before-read-2",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "missing"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "before-read-2",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "missing"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "aborted",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "missing",
+            "missing"
+          ],
+          "action": "accept",
+          "observed": "0"
+        },
+        {
+          "world": "aborted",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "missing",
+            "missing"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "after-recovery",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "missing",
+            "missing"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "after-recovery",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "missing",
+            "missing"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "before-retry",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "missing",
+            "missing"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "before-retry",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "missing",
+            "missing"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "before-read-1",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "found",
+            "found"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "before-read-1",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "found",
+            "found"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "before-read-2",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "missing",
+            "found"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "before-read-2",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "missing",
+            "found"
+          ],
+          "action": "retry",
+          "observed": "1"
+        }
+      ]
+    },
+    {
+      "enabled": [
+        "join",
+        "retry-check",
+        "original-check"
+      ],
+      "observations": [
+        {
+          "world": "aborted",
+          "queries": [],
+          "replies": [],
+          "action": "accept",
+          "observed": "0"
+        },
+        {
+          "world": "aborted",
+          "queries": [],
+          "replies": [],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "after-recovery",
+          "queries": [],
+          "replies": [],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "after-recovery",
+          "queries": [],
+          "replies": [],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "before-retry",
+          "queries": [],
+          "replies": [],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "before-retry",
+          "queries": [],
+          "replies": [],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "before-read-1",
+          "queries": [],
+          "replies": [],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "before-read-1",
+          "queries": [],
+          "replies": [],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "before-read-2",
+          "queries": [],
+          "replies": [],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "before-read-2",
+          "queries": [],
+          "replies": [],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "aborted",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "missing"
+          ],
+          "action": "accept",
+          "observed": "0"
+        },
+        {
+          "world": "aborted",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "missing"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "after-recovery",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "found"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "after-recovery",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "found"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "before-retry",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "found"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "before-retry",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "found"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "before-read-1",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "found"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "before-read-1",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "found"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "before-read-2",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "found"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "before-read-2",
+          "queries": [
+            "status"
+          ],
+          "replies": [
+            "found"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "aborted",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "missing",
+            "missing"
+          ],
+          "action": "accept",
+          "observed": "0"
+        },
+        {
+          "world": "aborted",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "missing",
+            "missing"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "after-recovery",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "found",
+            "found"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "after-recovery",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "found",
+            "found"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "before-retry",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "found",
+            "found"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "before-retry",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "found",
+            "found"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "before-read-1",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "found",
+            "found"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "before-read-1",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "found",
+            "found"
+          ],
+          "action": "retry",
+          "observed": "1"
+        },
+        {
+          "world": "before-read-2",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "found",
+            "found"
+          ],
+          "action": "accept",
+          "observed": "1"
+        },
+        {
+          "world": "before-read-2",
+          "queries": [
+            "status",
+            "status"
+          ],
+          "replies": [
+            "found",
+            "found"
+          ],
+          "action": "retry",
+          "observed": "1"
+        }
+      ]
+    }
+  ]
+}

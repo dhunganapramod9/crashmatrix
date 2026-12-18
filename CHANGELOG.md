@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+* Add `diagnose` to explain bounded recovery conflicts and find minimal
+  combinations of measured provider guarantees.
+* Compare recovery-time and settled audits for outstanding HTTP writes.
+
 ## 0.2.0 — local release candidate
 
 * Explore bounded recovery trees and target repeated checkpoint occurrences.

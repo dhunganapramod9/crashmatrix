@@ -6,6 +6,7 @@ from pathlib import Path
 from typing import NoReturn
 
 from .artifacts import capture, load, save, write
+from .contracts import BudgetExceeded, describe, diagnose
 from .model import Config, Divergence, Trial
 from .replay import minimize, replay
 from .report import render
@@ -25,6 +26,17 @@ def parser() -> argparse.ArgumentParser:
         description="Test restart safety in a trusted local Python scenario.",
     )
     commands = root.add_subparsers(dest="command", required=True)
+    diagnostic = commands.add_parser(
+        "diagnose", help="explain recovery conflicts and find minimal provider changes"
+    )
+    diagnostic.add_argument("study", type=Path)
+    diagnostic.add_argument(
+        "--reads", type=int, help="maximum reads, up to the study horizon"
+    )
+    diagnostic.add_argument(
+        "--budget", type=int, default=100000, help="maximum distinct search states"
+    )
+    diagnostic.add_argument("--json", action="store_true")
     test = commands.add_parser("test", help="explore checkpoint schedules")
     test.add_argument("script", nargs="?", type=Path, default=Path("scenario.py"))
     test.add_argument(
@@ -64,6 +76,13 @@ def parser() -> argparse.ArgumentParser:
 
 
 def run(args: argparse.Namespace) -> tuple[int, dict[str, object], str]:
+    if args.command == "diagnose":
+        report = diagnose(args.study, budget=args.budget, reads=args.reads)
+        return (
+            int(not report.feasible),
+            {"feasible": report.feasible, **asdict(report)},
+            describe(report),
+        )
     if args.command == "test":
         config = Config(
             args.depth,
@@ -152,7 +171,9 @@ def main() -> int:
         return code
     except (ValueError, RuntimeError, OSError) as exc:
         code = (
-            5
+            4
+            if isinstance(exc, BudgetExceeded)
+            else 5
             if isinstance(exc, Divergence)
             else 2
             if isinstance(exc, (ValueError, FileNotFoundError, FileExistsError))
